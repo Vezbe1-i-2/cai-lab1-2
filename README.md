@@ -8,11 +8,16 @@ Cilj vežbi je da kao tim od 3 člana savladate savremeni tok razvoja softvera k
 
 ### Podaci o timu (Popuniti pre predaje rada putem Pull Request-a)
 
+HEAD
 * **Član 1 (Vođa tima):** Ime Prezime, broj indeksa
 * **Član 2:** Bogdan Andjelkovic, mir10
+=======
+* **Član 1 (Vođa tima):** Predrag Vasev mir06/26
+* **Član 2:** Bogdan Andjelkovic mir10/26
+d5744be1659c0ef84454ff261c11cd533b8aa8ff
 * **Član 3:** Ime Prezime, broj indeksa
-* **Frontend URL (GitHub Pages):** `https://...`
-* **Backend API URL (Render):** `https://...`
+* **Frontend URL (GitHub Pages):** `https://vezbe1-i-2.github.io/cai-lab1-2/`
+* **Backend API URL (Render):** `https://cai-lab1-2-07tp.onrender.com`
 
 ---
 
