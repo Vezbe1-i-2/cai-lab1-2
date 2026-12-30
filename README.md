@@ -9,7 +9,7 @@ Cilj vežbi je da kao tim od 3 člana savladate savremeni tok razvoja softvera k
 ### Podaci o timu (Popuniti pre predaje rada putem Pull Request-a)
 
 * **Član 1 (Vođa tima):** Ime Prezime, broj indeksa
-* **Član 2:** Ime Prezime, broj indeksa
+* **Član 2:** Bogdan Andjelkovic, mir10
 * **Član 3:** Ime Prezime, broj indeksa
 * **Frontend URL (GitHub Pages):** `https://...`
 * **Backend API URL (Render):** `https://...`
